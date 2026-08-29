@@ -371,7 +371,7 @@ public:
 			}
 		}
 	}
-	void TopologicalOrder() {
+	void TopologicalSortDFS() {
 		stack s;
 		bool InStack[100];
 		bool visited[100];
@@ -420,5 +420,4 @@ int main() {
 	S.AddEdge(3, 4);
 	S.AddEdge(4, 5);
 	S.AddEdge(5, 2);
-	S.TopologicalOrder();
 }
